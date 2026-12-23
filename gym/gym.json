@@ -1,0 +1,34 @@
+{
+  "Roxanne": {
+    "pokemon": "Nosepass",
+    "bp": 16
+  },
+  "Brawly": {
+    "pokemon": "Makuhita",
+    "bp": 17
+  },
+  "Wattson": {
+    "pokemon": "Manectric",
+    "bp": 19
+  },
+  "Flannery": {
+    "pokemon": "Torkoal",
+    "bp": 20
+  },
+  "Norman": {
+    "pokemon": "Slaking",
+    "bp": 22
+  },
+  "Winona": {
+    "pokemon": "Altaria",
+    "bp": 23
+  },
+  "Tate & Liza": {
+    "pokemon": "Lunatone",
+    "bp": 22
+  },
+  "Wallace": {
+    "pokemon": "Milotic",
+    "bp": 24
+  }
+}
